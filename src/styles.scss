@@ -1,0 +1,104 @@
+/* ── Global Styles ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #343a40;
+  min-height: 100vh;
+}
+
+/* ── Brand Colors ── */
+:root {
+  --primary:     #e63946;
+  --secondary:   #457b9d;
+  --accent:      #f4a261;
+  --dark:        #1d3557;
+  --light-bg:    #f1faee;
+  --success:     #2a9d8f;
+  --danger:      #e63946;
+}
+
+/* ── Navbar override ── */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--primary) !important;
+}
+
+/* ── Card hover ── */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background-color: #c1121f;
+  border-color: #c1121f;
+}
+
+/* ── Page container ── */
+.page-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ── Badge status colors ── */
+.badge-pending    { background-color: #ffc107; color: #000; }
+.badge-confirmed  { background-color: #0d6efd; color: #fff; }
+.badge-delivered  { background-color: #198754; color: #fff; }
+.badge-cancelled  { background-color: #dc3545; color: #fff; }
+
+/* ── Spinner center ── */
+.spinner-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+/* ── Toast container ── */
+.toast-container {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 9999;
+}
+
+/* ── Auth pages ── */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--dark) 0%, var(--secondary) 100%);
+}
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  padding: 2rem;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--secondary); border-radius: 4px; }
